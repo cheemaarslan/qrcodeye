@@ -1,0 +1,18 @@
+[19-Jan-2026 18:48:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'D:\wamp-server\www\product/themes/altum/views/qr/partials/app_form.php' (include_path='.;C:\php\pear') in D:\wamp-server\www\product\app\core\View.php:44
+Stack trace:
+#0 D:\wamp-server\www\product\app\controllers\Qr.php(80): Altum\View->run(Object(stdClass))
+#1 [internal function]: Altum\Controllers\Qr->index()
+#2 D:\wamp-server\www\product\app\core\App.php(326): call_user_func_array(Array, Array)
+#3 D:\wamp-server\www\product\index.php(22): Altum\App->__construct()
+#4 {main}
+  thrown in D:\wamp-server\www\product\app\core\View.php on line 44
+[19-Jan-2026 18:55:16 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 18:55:40 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 18:56:13 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:15:17 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:15:43 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:16:14 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:16:26 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:19:11 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:19:12 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
+[19-Jan-2026 19:19:15 UTC] PHP Parse error:  syntax error, unexpected identifier "int", expecting variable in D:\wamp-server\www\product\vendor\bacon\bacon-qr-code\src\Common\ErrorCorrectionLevel.php on line 24
